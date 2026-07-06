@@ -7,7 +7,7 @@
 
     <groupId>com.example</groupId>
     <artifactId>java-app</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <name>Java Application</name>
@@ -18,7 +18,7 @@
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <junit.version>5.10.0</junit.version>
-        <jacoco.version>0.8.10</jacoco.version>
+        <jacoco.version>0.8.13</jacoco.version>
         <maven.compiler.plugin.version>3.11.0</maven.compiler.plugin.version>
         <maven.surefire.plugin.version>3.0.0</maven.surefire.plugin.version>
         <sonar.projectKey>java-app</sonar.projectKey>
@@ -109,13 +109,30 @@
     </build>
 
     <profiles>
-        <profile>
-            <id>sonar</id>
-            <properties>
-                <sonar.sources>src/main</sonar.sources>
-                <sonar.tests>src/test</sonar.tests>
-                <sonar.coverage.jacoco.xmlReportPaths>target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
-            </properties>
-        </profile>
+     <profile>
+    <id>sonar</id>
+    <properties>
+        <sonar.host.url>http://172.16.5.106:9000</sonar.host.url>
+        <sonar.projectKey>java-app</sonar.projectKey>
+        <sonar.projectName>Java Application</sonar.projectName>
+        <sonar.sources>src/main</sonar.sources>
+        <sonar.tests>src/test</sonar.tests>
+        <sonar.coverage.jacoco.xmlReportPaths>
+            target/site/jacoco/jacoco.xml
+        </sonar.coverage.jacoco.xmlReportPaths>
+
+    </properties>
+</profile>
     </profiles>
+<distributionManagement>
+<!--    <repository>
+        <id>nexus</id>
+        <url>http://172.16.5.106:8081/repository/JavaApplication/</url>
+    </repository> -->
+
+    <snapshotRepository>
+        <id>nexus</id>
+        <url>http://172.16.5.106:8081/repository/JavaApplication/</url>
+    </snapshotRepository>
+</distributionManagement>
 </project>

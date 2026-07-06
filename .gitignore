@@ -1,0 +1,17 @@
+# Java Project
+target/
+*.class
+*.jar
+*.war
+*.zip
+.idea/
+*.iml
+.DS_Store
+.classpath
+.project
+.settings/
+*.log
+*.swp
+*.swo
+*~
+.vscode/

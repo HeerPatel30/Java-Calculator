@@ -112,7 +112,7 @@
      <profile>
     <id>sonar</id>
     <properties>
-        <sonar.host.url>http://172.16.5.106:9000</sonar.host.url>
+        <sonar.host.url>http://172.16.5.104:9000</sonar.host.url>
         <sonar.projectKey>java-app</sonar.projectKey>
         <sonar.projectName>Java Application</sonar.projectName>
         <sonar.sources>src/main</sonar.sources>

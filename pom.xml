@@ -110,7 +110,7 @@
 
     <profiles>
      <profile>
-    <id>sonar</id>
+  
     <properties>
         
         <sonar.projectKey>java-app</sonar.projectKey>
